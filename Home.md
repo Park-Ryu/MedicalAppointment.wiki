@@ -4,3 +4,4 @@
 
 ### 목차
 * [팀원 소개](https://github.com/Park-Ryu/MedicalAppointment/wiki/TeamInfo)
+* [사용자 인터페이스](https://github.com/Park-Ryu/MedicalAppointment/wiki/UI)
