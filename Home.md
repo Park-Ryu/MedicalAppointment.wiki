@@ -1,6 +1,8 @@
 # H-medic Wiki
 [2023년도 1학기 oss_teamProject](https://github.com/Park-Ryu/MedicalAppointment/wiki/)
 
+<img src="https://cdn.pixabay.com/photo/2021/02/19/04/00/doctor-6029164_960_720.png" width="600px" height="450px" title="px(픽셀) 크기 설정" alt="RubberDuck"></img><br/>
+
 <b> H-medic 서비스 소개: 병원 진료 일정을 쉽게 관리할 수 있는 서비스입니다. </b>
 
 </br>
