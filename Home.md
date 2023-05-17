@@ -6,19 +6,22 @@
 
 
 ## **목차**
-### [Home](https://github.com/Park-Ryu/MedicalAppointment/wiki)
+### 🌳  [Home](https://github.com/Park-Ryu/MedicalAppointment/wiki)
 
-### 1. 프로젝트 팀원 소개
-*[Team_info](https://github.com/Park-Ryu/MedicalAppointment/wiki/Team_Info)
+### 🌳  **1. 프로젝트 팀원 소개**
+🌱 [Team_info](https://github.com/Park-Ryu/MedicalAppointment/wiki/Team_Info)
+* 🍎 박원진
+* 🍎 류지연
 
+### 🌳  **2. 개발 일지**
 
-### 2. **
+### 🌳  **3. 사용자_상세설명**
+🌱 **예약 CRUD**
+🌱 **예약 내역 검색**
 
-### 3.
-
-### 4. **팀원 소개**
-* [팀원 소개](https://github.com/Park-Ryu/MedicalAppointment/wiki/TeamInfo)   
-
-
-[팀원 소개](https://github.com/Park-Ryu/MedicalAppointment/wiki/TeamInfo)   
-[사용자 인터페이스](https://github.com/Park-Ryu/MedicalAppointment/wiki/UI)   
+### 🌳 **4. 프로그램_소개 및 상세설명**
+🌱 **H-medic**
+* 🍎 H-medic 소개
+* 🍎 기능 및 역할
+* 🍎 사용 예시
+* 🍎 기대 효과
