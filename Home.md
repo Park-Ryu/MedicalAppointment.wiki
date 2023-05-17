@@ -8,8 +8,9 @@
 ## **목차**
 ### [Home](https://github.com/Park-Ryu/MedicalAppointment/wiki)
 
-### 1. **기능 소개 및 사용**
-* [실행 예시]
+### 1. 프로젝트 팀원 소개
+*[Team_info](https://github.com/Park-Ryu/MedicalAppointment/wiki/Team_Info)
+
 
 ### 2. **
 
